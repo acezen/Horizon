@@ -60,10 +60,80 @@
         "enabled": true,
         "category": "ai-economics",
         "profile": "agi-economics"
+      },
+      {
+        "name": "OpenAI News",
+        "url": "https://openai.com/news/rss.xml",
+        "enabled": true,
+        "category": "ai-tools",
+        "profile": "ai-agent-tools"
+      },
+      {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/rss.xml",
+        "enabled": true,
+        "category": "ai-tools",
+        "profile": "ai-agent-tools"
+      },
+      {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/technology/ai/rss/",
+        "enabled": true,
+        "category": "ai-tools",
+        "profile": "ai-agent-tools"
+      },
+      {
+        "name": "Mistral",
+        "url": "https://mistral.ai/rss.xml",
+        "enabled": true,
+        "category": "ai-tools",
+        "profile": "ai-agent-tools"
+      },
+      {
+        "name": "Qwen Blog",
+        "url": "https://qwenlm.github.io/blog/index.xml",
+        "enabled": true,
+        "category": "ai-tools",
+        "profile": "ai-agent-tools"
+      },
+      {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/feed.xml",
+        "enabled": true,
+        "category": "ai-tools",
+        "profile": "ai-agent-tools"
+      },
+      {
+        "name": "GitHub AI & ML",
+        "url": "https://github.blog/ai-and-ml/feed/",
+        "enabled": true,
+        "category": "ai-tools",
+        "profile": "ai-agent-tools"
+      },
+      {
+        "name": "Latent Space",
+        "url": "https://www.latent.space/feed",
+        "enabled": true,
+        "category": "ai-tools",
+        "profile": "ai-agent-tools"
+      },
+      {
+        "name": "Epoch AI",
+        "url": "https://epochai.substack.com/feed",
+        "enabled": true,
+        "category": "ai-economics",
+        "profile": "agi-economics"
+      },
+      {
+        "name": "Import AI",
+        "url": "https://importai.substack.com/feed",
+        "enabled": true,
+        "category": "ai-economics",
+        "profile": "agi-economics"
       }
     ],
     "reddit": {
-      "enabled": true,
+      "enabled": false,
       "subreddits": [
         {
           "subreddit": "MachineLearning",
@@ -89,6 +159,30 @@
       ],
       "users": [],
       "fetch_comments": 10
+    },
+    "telegram": {
+      "enabled": true,
+      "channels": [
+        {
+          "channel": "zaihuapd",
+          "enabled": true,
+          "fetch_limit": 20,
+          "category": "ai-news",
+          "profile": [
+            "ai-agent-tools",
+            "agi-economics"
+          ]
+        }
+      ]
+    },
+    "google_news": {
+      "enabled": true,
+      "query": "\"AI layoffs\" OR \"AI jobs\" OR \"automation employment\" OR \"AI hiring\"",
+      "language": "en",
+      "country": "US",
+      "max_results": 30,
+      "category": "ai-economics",
+      "profile": "agi-economics"
     }
   },
   "collection": {

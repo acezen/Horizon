@@ -19,6 +19,7 @@ jobs:
       - name: Run Horizon
         env:
           DOUBAO_API_KEY: ${{ secrets.DOUBAO_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: uv run horizon --hours 24
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
