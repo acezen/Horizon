@@ -6,35 +6,53 @@ lang: zh
 ---
 
 {% raw %}
-> 从 9 条内容中筛选出 1 条重要资讯。
+> 从 36 条内容中筛选出 2 条重要资讯。
 
 ---
 
+**AI 工具与 Agent**
+1. [蚂蚁百灵开源 Ling-3.3-flash：1M 上下文，AA 智能指数开源第二](#item-ai-agent-tools-1) ⭐️ 8.0/10
+
 **AGI 经济与职业影响**
-1. [前沿 AI 约 11 个月后抵达笔记本级开源模型](#item-agi-economics-1) ⭐️ 7.0/10
+1. [中国拟加快数据规则制定，支持 AI 使用合法获取数据](#item-agi-economics-1) ⭐️ 7.0/10
+
+---
+
+## AI 工具与 Agent
+
+<a id="item-ai-agent-tools-1"></a>
+### [蚂蚁百灵开源 Ling-3.3-flash：1M 上下文，AA 智能指数开源第二](https://www.bjnews.com.cn/detail/1798260168129048.html) ⭐️ 8.0/10
+
+蚂蚁百灵于 12 月 26 日发布并开源 Ling-3.3-flash，该模型支持 1M Token 上下文，定价为每百万 Token 输入 2.2 元、输出 8.8 元、缓存命中 0.22 元；其 Artificial Analysis 智能指数从上一代的 30 分升至 41 分，在全球开源模型中排名第二，并在开源 Flash 模型中居首。
+
+telegram · zaihuapd · 12月26日 07:55
+
+**「影响」** 对个人开发者和 agent 工作流来说，这是可以立刻纳入多模型对比的低成本长上下文选项：1M 上下文配合每百万 Token 2.2 元输入、8.8 元输出、缓存命中 0.22 元的定价，适合实测长文档处理、代码库问答和缓存复用较多的 agent 场景。Artificial Analysis 榜单显示，其 41 分位于 Kimi K3.1 Pro \(Max\) 的 43 分之后、DeepSeek V4.1 Flash 1214 \(Max\) 的 40 分之前；它比上一代提升 11 分，但仍未进入闭源前沿梯队。它的定位是值得试用的高性价比开源选项，而不是代际跃迁。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://artificialanalysis.ai/leaderboards/models">LLM Leaderboard - Comparison of AI models ... | Artificial Analysis</a></li>
+<li><a href="https://finance.yahoo.com/technology/ai/articles/ant-group-open-sources-ling-070000399.html?fr=sycsrp_catchall">Ant Group Open-Sources Ling-3.3-flash with Major Agentic ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#开源模型`, `#Ling-3.3-flash`, `#蚂蚁百灵`, `#长上下文`, `#模型定价`, `#AA智能指数`
 
 ---
 
 ## AGI 经济与职业影响
 
 <a id="item-agi-economics-1"></a>
-### [前沿 AI 约 11 个月后抵达笔记本级开源模型](https://epoch.ai/data-insights/laptop-open-models-eci-gap) ⭐️ 7.0/10
+### [中国拟加快数据规则制定，支持 AI 使用合法获取数据](https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports) ⭐️ 7.0/10
 
-Epoch AI 的数据洞察用其 ECI 基准聚合指数对比后指出，笔记本可运行的开源模型平均滞后前沿模型约 11 个月。Hacker News 讨论中多位评论者质疑这种“等效”解读：有人以 GPT-5 与 Qwen 3.8 27b 的对照为例，指出小模型在上下文窗口、上下文崩塌、函数调用稳定性和陷入循环等方面差距明显；另有观点认为，约 30B 的常见参数规模是由消费级 GPU 与 MacBook 的内存容量（及不灾难性的量化水平）决定的，而非能力上限，若笔记本内存更大，可用的模型与滞后期都会不同。也有人以自己的 128GB M3 Max 运行 Mistral 5 Nano 的体验表示本地模型已相当可用，主要瓶颈在 prompt 处理速度。
+据中央电视台 12 月 26 日报道（彭博社转载），中国计划加快出台规则，支持将合法获取的数据用于人工智能训练和推理；国家数据局表示将制定涵盖数据权属、收益分配和安全治理等方面的更细化指引，但报道未公布具体时间表。
 
-hackernews · ksec · 12月26日 16:19 · [社区讨论](https://news.ycombinator.com/item?id=51062875)
+telegram · zaihuapd · 12月26日 11:05
 
-**「影响」** 这一“11 个月”的数字来自单一聚合指数（Epoch 称参数量低于 40B 的开源模型在 ECI 上平均滞后 11.2 个月），而这种口径本身可能系统性低估现实差距——另一份分析用不同口径衡量开放权重与闭源前沿的差距，给出 Epoch 指数约 4 个月、私有基准约 10 个月、算力约 16 个月的结果，并强调真正的看点在于滞后随时间如何变化。因此该指标更适合作为能力扩散的趋势信号，而非“本地模型已够用”的证据：对以部署与采购为决策依据的从业者，聚合基准上的“等效”不等于可用性等效，上下文窗口、工具调用与长程稳定性等尚未被充分计入；同时，本地模型的实际可用性受硬件内存约束，模型规模的分布更多反映市场供给的硬件条件，而非能力天花板，这会成为隐私敏感与离线场景中本地推理落地节奏的关键变量。
+**「影响与判断」** 这是监管层就 AI 训练数据供给释放的政策信号：若细则落地，数据权属与收益分配规则将直接决定企业能否合规获取、使用训练与推理数据，并影响数据持有方的授权意愿与定价方式。但该报道仅给出方向性表述，未披露时间表、规则细节或配套数据，实际约束力与落地节奏仍不明确，现阶段只能视为方向信号而非可执行的合规依据。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">Laptop - sized open models match frontier 11 months later | Epoch AI</a></li>
-<li><a href="https://dev.to/stepinto/how-far-behind-are-open-weights-measured-eml">How Far Behind Are Open Weights, Measured - DEV Community</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Epoch AI`, `#open models`, `#benchmarks`, `#AGI timelines`, `#capability diffusion`, `#local inference`, `#RAM constraints`
+**标签**: `#中国`, `#AI政策`, `#数据治理`, `#训练数据`, `#监管`, `#国家数据局`
 
 ---
 {% endraw %}
