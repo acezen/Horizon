@@ -118,15 +118,15 @@
         "profile": "ai-agent-tools"
       },
       {
-        "name": "Epoch AI",
-        "url": "https://epochai.substack.com/feed",
+        "name": "MIT Technology Review AI",
+        "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed/",
         "enabled": true,
         "category": "ai-economics",
         "profile": "agi-economics"
       },
       {
-        "name": "Import AI",
-        "url": "https://importai.substack.com/feed",
+        "name": "Stratechery",
+        "url": "https://stratechery.com/feed/",
         "enabled": true,
         "category": "ai-economics",
         "profile": "agi-economics"
@@ -177,10 +177,10 @@
     },
     "google_news": {
       "enabled": true,
-      "query": "\"AI layoffs\" OR \"AI jobs\" OR \"automation employment\" OR \"AI hiring\"",
+      "query": "(\"AI layoffs\" OR \"AI job cuts\" OR \"AI hiring\" OR \"AI employment\" OR \"AI automation jobs\") (site:reuters.com OR site:ft.com OR site:economist.com OR site:bloomberg.com OR site:cnbc.com OR site:axios.com)",
       "language": "en",
       "country": "US",
-      "max_results": 30,
+      "max_results": 20,
       "category": "ai-economics",
       "profile": "agi-economics"
     }
