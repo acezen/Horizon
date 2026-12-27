@@ -1,8 +1,8 @@
 {
   "ai": {
     "provider": "doubao",
-    "model": "deepseek-v4-1-flash-261017",
-    "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+    "model": "deepseek-v4.1-flash-1214",
+    "base_url": "https://ark.cn-beijing.volces.com/api/plan/v3",
     "api_key_env": "DOUBAO_API_KEY",
     "temperature": 0.3,
     "max_tokens": 8192,
