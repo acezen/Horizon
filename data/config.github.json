@@ -176,7 +176,7 @@
       ]
     },
     "google_news": {
-      "enabled": true,
+      "enabled": false,
       "query": "(\"AI layoffs\" OR \"AI job cuts\" OR \"AI hiring\" OR \"AI employment\" OR \"AI automation jobs\") (site:reuters.com OR site:ft.com OR site:economist.com OR site:bloomberg.com OR site:cnbc.com OR site:axios.com)",
       "language": "en",
       "country": "US",
