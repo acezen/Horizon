@@ -12,7 +12,7 @@ permalink: /feed-en.xml
   <author>
     <name>{{ site.title | xml_escape }}</name>
   </author>
-  {% assign en_posts = site.posts | where: "lang", "en" %}
+  {% assign en_posts = site.posts | where: "lang", "en" | where_exp: "p", "p.weekly != true" %}
   {% for post in en_posts limit:7 %}
   <entry>
     <title>{{ post.title | escape }}</title>
